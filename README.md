@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/mansa.png" alt="MANSA" width="240">
+</p>
+
 # Mansa
 
 > **Authorized wireless security assessment framework.**
@@ -52,8 +56,7 @@ mansa assess --sim
 ```
 
 The interactive console is retired and unavailable in this release. The
-per-tool TUI is excluded from builds (`//go:build ignore`) pending the redirect
-of qyvora-tui to the future AI orchestration layer; a bare invocation prints
+per-tool TUI is excluded from builds (`//go:build ignore`) per Decision D1 (2026-12-19): frameworks are one-shot CLIs and the interactive TUI belongs exclusively to qyvora-ai; a bare invocation prints
 CLI usage. Use the one-shot commands above.
 
 Machine-readable output:
